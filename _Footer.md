@@ -1,0 +1,1 @@
+_Application developed using Scrum methodology!_
