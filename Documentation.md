@@ -1,2 +1,2 @@
 ### Documentation - javadocs
-[link - ](https://adriankarolewski.github.io/ScenarioQualityCheckerI8_2_2021/)https://adriankarolewski.github.io/ScenarioQualityCheckerI8_2_2021/
+[link - ](https://sniochup.github.io/scenario-quality-checker/)https://sniochup.github.io/scenario-quality-checker/
